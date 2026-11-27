@@ -882,9 +882,9 @@ The **«Utyansky Index»** standard is distributed under a transparent hybrid **
 * 📦 **v2.6.8-DEVKIT (October 21, 2026 / Standalone Visual Manipulator & DOM Inspector):**
   * Floating browser HUD dock, 1-click slot capture [IDX], laser grid [PXL], VAU cheat code, and elimination of 30-min CSS ping-pong.
   * [ 📖 Read Founder Story ➔ ](docs/ru/RELEASE_v2_6_8_UTYANSKY_DEVKIT_VISUAL_MANIPULATOR.md) | [ 📋 Enterprise Runtime ➔ ](docs/ANNOUNCEMENT.md)
-* 🏛️ **v3.0 — v5.1 ENTERPRISE (November 19, 2026 / Industrial Protection Runtime):**
+* 🏛️ **v3.0 — v5.1 ENTERPRISE (Industrial Protection Runtime & Dual Patent Shield):**
   * **Line Status:** Versions v3.0 through v5.1 are designated to the proprietary commercial Enterprise Runtime. Delivering hardware-level codebase integrity control, mission-critical kernel isolation, and architecture protection against destructive autonomous AI mutations.
-  * **Battle Deployment:** Engineered 100% on the Enterprise v5.1 standard, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform is deployed in active closed R&D *(Rospatent RF App № 2026696205)*.
+  * **Battle Deployment & Dual Patent:** Engineered 100% on the Enterprise v5.1 standard in record time, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform has been formally registered in the State Register of Computer Software (**Rospatent Certificate № 2026696929, Nov 24, 2026**). Official portal: [vcodes.ru](https://vcodes.ru).
   * [ 🤝 Request Audit & Enterprise v5.1 Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
 * 🔮 **(Under Active R&D / Preview):**
   * **Autonomous Multi-Agent Swarms:** Zero-conflict concurrent code engineering for swarms of 10–20 autonomous AI agents in monorepos.
@@ -1049,7 +1049,7 @@ The **«Utyansky Index»** standard is distributed under a transparent hybrid **
 * 📦 **v2.6.8-DEVKIT (October 21, 2026 / Standalone Visual Manipulator & DOM Inspector):**
   * Floating browser HUD toolbar, 1-click `[IDX]` element capture, laser grid `[PXL]`, `VAU` hotkey cheat code, eliminating 30-minute CSS ping-pong.
   * [ 📖 Read Origin Story ➔ ](docs/en/RELEASE_v2_6_8_UTYANSKY_DEVKIT_VISUAL_MANIPULATOR.md) | [ 📋 Enterprise Runtime ➔ ](docs/ANNOUNCEMENT.md)
-* 🏛️ **v3.0 — v5.1 ENTERPRISE (November 19, 2026 / Industrial Protection Runtime):**
+* 🏛️ **v3.0 — v5.1 ENTERPRISE (Industrial Protection Runtime & Dual Patent Shield):**
   * **Line Status:** Versions v3.0 through v5.1 are designated to the proprietary commercial Enterprise Runtime. Delivering hardware-level codebase integrity control, mission-critical kernel isolation, and architecture protection against destructive autonomous AI mutations.
-  * **Battle Deployment:** Engineered 100% on the Enterprise v5.1 standard, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform is deployed in active closed R&D *(Rospatent RF App № 2026696205)*.
+  * **Battle Deployment & Dual Patent:** Engineered 100% on the Enterprise v5.1 standard in record time, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform has been formally registered in the State Register of Computer Software (**Rospatent Certificate № 2026696929, Nov 24, 2026**). Official portal: [vcodes.ru](https://vcodes.ru).
   * [ 🤝 Request Audit & Enterprise v5.1 Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
