@@ -60,7 +60,7 @@
 [![Точность](https://img.shields.io/badge/Точность%20понимания-99.9%25-10b981.svg)](https://index.utyanskiy.ru)
 [![Парадигма: IDX-Constrained RAG](https://img.shields.io/badge/Парадигма-IDX--Constrained%20RAG-8b5cf6.svg)](docs/ru/LLM_INDEPENDENT_AUDIT_RU.md)
 [![CI Validation](https://github.com/vlad-utyansky/utyansky-index/actions/workflows/validate-index.yml/badge.svg)](https://github.com/vlad-utyansky/utyansky-index/actions)
-[![V-CODES AI Telemetry](https://ai.utyanskiy.ru/beacon.svg?source=github)](https://ai.utyanskiy.ru/llms.txt?source=github)
+[![V-CODES AI Telemetry](https://img.shields.io/badge/V--CODES-AI%20Telemetry%20%26%20AIO-8b5cf6.svg)](https://github.com/vlad-utyansky/ai-metrika)
 [![CI Speed](https://img.shields.io/badge/CI_Speed-0.006s-10b981.svg)](examples/validate-index.js)
 [![Автор](https://img.shields.io/badge/Автор-Утянский%20Владислав%20Анатольевич-6366f1.svg)](https://utyanskiy.ru)
 
@@ -915,9 +915,10 @@ MCP является транспортной шиной вызова инстр
 * 📦 **v2.6.8-DEVKIT (21 Октября 2026 / Автономный Визуальный Манипулятор и Инспектор DOM):**
   * Парящий HUD-пульт браузера, захват индексов `[IDX]` в один клик, лазерная сетка `[PXL]`, чит-код `VAU` и устранение 30-минутного CSS-пинг-понга.
   * [ 📖 Читать историю создания ➔ ](docs/ru/RELEASE_v2_6_8_UTYANSKY_DEVKIT_VISUAL_MANIPULATOR.md)
-* 🏛️ **v3.0 — v5.1 ENTERPRISE (Промышленный Контур Защиты & Двойной Патентный Бронекупол):**
+* 🏛️ **v3.0 — v5.1 ENTERPRISE (27 Ноября 2026 / Промышленный Контур Защиты & Двойной Патентный Бронекупол):**
+  * **Официальный релиз и боевое бета-тестирование (27 Ноября 2026):** На базе архитектурного ядра Enterprise v5.1 в сжатые сроки спроектирован и запущен в открытое пилотное бета-тестирование суверенный программный комплекс сквозной телеметрии поискового ИИ, фиксации нейроритмов и предиктивной AIO-адаптации сайтов [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) (**Свидетельство Роспатента РФ № 2026696929 от 24.11.2026**). Комплекс обеспечивает детализированный мониторинг активности поисковых нейросетей (ChatGPT, Claude, Perplexity, Apple Intelligence, Яндекс Нейро) с детерминированной $O(1)$-эффективностью. Официальный портал стенда: [vcodes.ru](https://vcodes.ru).
   * **Статус линейки:** Версии с v3.0 по v5.1 отнесены к закрытому коммерческому контуру промышленной защиты (Enterprise Runtime). Включают механизмы аппаратного контроля целостности кодовой базы, изоляцию критических ядер и защиту от разрушения архитектуры автономными AI-агентами.
-  * **Боевое внедрение и Двойной Патент:** На базе архитектуры Enterprise v5.1 в рекордные сроки спроектирован, запущен и официально зарегистрирован в государственном реестре программный комплекс сквозной аналитики ИИ-трафика и фиксации нейроритмов [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) (**Свидетельство Роспатента РФ № 2026696929 от 24.11.2026**). Официальный портал: [vcodes.ru](https://vcodes.ru).
+  * [ 🌐 Открыть репозиторий V-CODES AI-Metrika на GitHub ➔ ](https://github.com/vlad-utyansky/ai-metrika)
   * [ 🤝 Запросить аудит и внедрение Enterprise v5.1 (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
 
 * 🔮 **(В разработке / R&D Preview):**

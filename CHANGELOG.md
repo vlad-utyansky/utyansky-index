@@ -5,11 +5,13 @@ This document tracks all changes, releases, architectural specifications, and pa
 
 ---
 
-## 🏛️ [v5.1 Enterprise] — November 19, 2026 — 🚀 Enterprise v5.1 Deployment
+## 🏛️ [v5.1 Enterprise] — November 27, 2026 — 🚀 Enterprise v5.1 Release & V-CODES AI-Metrika Public Pilot
 
-* **Enterprise Runtime Status:** Transition of mission-critical systems to the deterministic commercial Enterprise v5.1 standard.
-* **Production Deployment:** Engineered 100% on the Enterprise v5.1 standard, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) telemetry platform is live in production *(Rospatent RF App № 2026696205 | FIPS EA-207479)*.
-* **Access Terms:** Supplied strictly on a commercial basis under audit and deployment agreements (info@vau.ru).
+* **Official Release & Live Pilot Beta:** Engineered on the Enterprise v5.1 standard, the autonomous search AI telemetry, neurorhythms recording, and predictive AIO adaptation platform [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) has entered public pilot beta testing (**Rospatent Certificate № 2026696929, Nov 24, 2026**).
+* **End-to-End AI Telemetry & Neurorhythms:** First formalization and legal registration of search AI crawling wave dynamics and retrieval cycles across LLM agents (ChatGPT, Claude, Perplexity, Applebot, Yandex Neuro) with deterministic $O(1)$ efficiency.
+* **Dual Patent Shield:** Cross-linking and unified architecture pairing Rospatent Certificates № 2026691737 (architecture) and № 2026696929 (AI telemetry & neurorhythms).
+* **Live Showcase Portal:** Safe demonstration environment open on the benchmark domain [vcodes.ru](https://vcodes.ru).
+* **Core Access Terms:** Enterprise Runtime kernel is supplied strictly on a commercial basis under audit and deployment agreements (info@vau.ru).
 
 ---
 
