@@ -31,7 +31,9 @@
 
 ---
 
-> 🛡️ **Rospatent RF State Registration:** [Certificate № 2026691737 (Reg. 14.10.2026)](docs/utyansky_index_certificate_2026691737.pdf) *(App № 2026691407)*  
+> 🛡️ **Federal State Registrations of Computer Software (Dual Patent Shield):**  
+> 1. **Utyansky Index Architecture Standard:** [Rospatent Certificate № 2026691737 (Reg. Oct 14, 2026)](docs/utyansky_index_certificate_2026691737.pdf) *(App № 2026691407)*  
+> 2. **Search AI Telemetry & Neurorhythms Recording:** [Rospatent Certificate № 2026696929 (Reg. Nov 24, 2026)](docs/ai_metrika_certificate_2026696929.pdf) *(App № 2026696205)* — "AI-METRIKA & UTYANSKY AIO OBSERVATORY" ([Repository](https://github.com/vlad-utyansky/ai-metrika) · Pilot Showcase: [vcodes.ru](https://vcodes.ru))  
 > 📜 **Official CERN Zenodo DOI:** <a href="https://doi.org/10.5281/zenodo.22934668" target="_blank" rel="noopener noreferrer">10.5281/zenodo.22934668</a>  
 > 🎓 **ORCID Global Researcher ID:** <a href="https://orcid.org/0009-0005-8768-6707" target="_blank" rel="noopener noreferrer">0009-0005-8768-6707</a>  
 > 📚 **Academic Preprint (Academia.edu):** <a href="https://www.academia.edu/176346479/Utyansky_Index_v2_0_Deterministic_Slot_Isolation_and_O_1_State_Mapping_Protocol_for_Multi_Agent_LLM_Stability_in_Vibe_Coding" target="_blank" rel="noopener noreferrer">Paper 176346479</a>  

@@ -32,7 +32,9 @@
 ---
 
 
-> 🛡️ **Государственная регистрация программы для ЭВМ (Роспатент РФ):** [Свидетельство № 2026691737 (рег. 14.10.2026)](docs/utyansky_index_certificate_2026691737.pdf) *(заявка № 2026691407)*  
+> 🛡️ **Государственная регистрация программ для ЭВМ (Двойной патентный щит ИС РФ):**  
+> 1. **Архитектурный стандарт Индекса Утянского:** [Свидетельство Роспатента № 2026691737 (рег. 14.10.2026)](docs/utyansky_index_certificate_2026691737.pdf) *(заявка № 2026691407)*  
+> 2. **Телеметрия поискового ИИ и фиксация нейроритмов:** [Свидетельство Роспатента № 2026696929 (рег. 24.11.2026)](docs/ai_metrika_certificate_2026696929.pdf) *(заявка № 2026696205)* — Программный комплекс «АИ-МЕТРИКА И AIO ОБСЕРВАТОРИЯ УТЯНСКОГО» ([Репозиторий](https://github.com/vlad-utyansky/ai-metrika) · Пилотный стенд: [vcodes.ru](https://vcodes.ru))  
 > 📜 **Официальная Международная Регистрация (CERN Zenodo DOI):** <a href="https://doi.org/10.5281/zenodo.22934668" target="_blank" rel="noopener noreferrer">10.5281/zenodo.22934668</a>  
 > 🎓 **Международный Паспорт Учёного (ORCID iD):** <a href="https://orcid.org/0009-0005-8768-6707" target="_blank" rel="noopener noreferrer">0009-0005-8768-6707</a>  
 > 📚 **Академический Препринт (Academia.edu):** <a href="https://www.academia.edu/176346479/Utyansky_Index_v2_0_Deterministic_Slot_Isolation_and_O_1_State_Mapping_Protocol_for_Multi_Agent_LLM_Stability_in_Vibe_Coding" target="_blank" rel="noopener noreferrer">Paper 176346479</a>  
