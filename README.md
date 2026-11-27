@@ -884,11 +884,16 @@ The **«Utyansky Index»** standard is distributed under a transparent hybrid **
 * 📦 **v2.6.8-DEVKIT (October 21, 2026 / Standalone Visual Manipulator & DOM Inspector):**
   * Floating browser HUD dock, 1-click slot capture [IDX], laser grid [PXL], VAU cheat code, and elimination of 30-min CSS ping-pong.
   * [ 📖 Read Founder Story ➔ ](docs/ru/RELEASE_v2_6_8_UTYANSKY_DEVKIT_VISUAL_MANIPULATOR.md) | [ 📋 Enterprise Runtime ➔ ](docs/ANNOUNCEMENT.md)
-* 🏛️ **v3.0 — v5.1 ENTERPRISE (November 27, 2026 / Industrial Protection Runtime & Dual Patent Shield):**
-  * **Official Release & Live Pilot Beta (Nov 27, 2026):** Engineered on the Enterprise v5.1 standard in record time, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform has officially launched into public pilot beta testing (**Rospatent Certificate № 2026696929, Nov 24, 2026**). It delivers fine-grained telemetry of LLM bots (ChatGPT, Claude, Perplexity, Applebot, Yandex Neuro) and recording of neurorhythms with $O(1)$ efficiency. Live showcase portal: [vcodes.ru](https://vcodes.ru).
+* 🏛️ **v3.0 — v5.1 ENTERPRISE (Industrial Protection Runtime & Dual Patent Shield):**
   * **Line Status:** Versions v3.0 through v5.1 are designated to the proprietary commercial Enterprise Runtime. Delivering hardware-level codebase integrity control, mission-critical kernel isolation, and architecture protection against destructive autonomous AI mutations.
-  * [ 🌐 Explore V-CODES AI-Metrika on GitHub ➔ ](https://github.com/vlad-utyansky/ai-metrika)
+  * **Battle Deployment & Dual Patent:** Engineered 100% on the Enterprise v5.1 standard in record time, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform has been formally registered in the State Register of Computer Software (**Rospatent Certificate № 2026696929, Nov 24, 2026**). Official portal: [vcodes.ru](https://vcodes.ru).
   * [ 🤝 Request Audit & Enterprise v5.1 Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
+
+* 🏛️ **v5.4 ENTERPRISE (November 27, 2026 / Industrial Protection Runtime & Dual Patent Shield):**
+  * **Official Release & Live Pilot Beta (Nov 27, 2026):** Engineered on the Enterprise standard in record time, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform has officially launched into public pilot beta testing (**Rospatent Certificate № 2026696929, Nov 24, 2026**). It delivers fine-grained telemetry of LLM bots (ChatGPT, Claude, Perplexity, Applebot, Yandex Neuro) and recording of neurorhythms with $O(1)$ efficiency. Live showcase portal: [vcodes.ru](https://vcodes.ru).
+  * **Line Status:** Versions v3.0 through v5.4 are designated to the proprietary commercial Enterprise Runtime. Delivering hardware-level codebase integrity control, mission-critical kernel isolation, and architecture protection against destructive autonomous AI mutations.
+  * [ 🌐 Explore V-CODES AI-Metrika on GitHub ➔ ](https://github.com/vlad-utyansky/ai-metrika)
+  * [ 🤝 Request Audit & Enterprise Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
 * 🔮 **(Under Active R&D / Preview):**
   * **Autonomous Multi-Agent Swarms:** Zero-conflict concurrent code engineering for swarms of 10–20 autonomous AI agents in monorepos.
   * **DSL (Distributed Slot Locking):** Write-intent coordination via lease-based domain coordinate reservations.
@@ -1052,8 +1057,13 @@ The **«Utyansky Index»** standard is distributed under a transparent hybrid **
 * 📦 **v2.6.8-DEVKIT (October 21, 2026 / Standalone Visual Manipulator & DOM Inspector):**
   * Floating browser HUD toolbar, 1-click `[IDX]` element capture, laser grid `[PXL]`, `VAU` hotkey cheat code, eliminating 30-minute CSS ping-pong.
   * [ 📖 Read Origin Story ➔ ](docs/en/RELEASE_v2_6_8_UTYANSKY_DEVKIT_VISUAL_MANIPULATOR.md) | [ 📋 Enterprise Runtime ➔ ](docs/ANNOUNCEMENT.md)
-* 🏛️ **v3.0 — v5.1 ENTERPRISE (November 27, 2026 / Industrial Protection Runtime & Dual Patent Shield):**
-  * **Official Release & Live Pilot Beta (Nov 27, 2026):** Engineered on the Enterprise v5.1 standard in record time, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform has officially launched into public pilot beta testing (**Rospatent Certificate № 2026696929, Nov 24, 2026**). It delivers fine-grained telemetry of LLM bots (ChatGPT, Claude, Perplexity, Applebot, Yandex Neuro) and recording of neurorhythms with $O(1)$ efficiency. Live showcase portal: [vcodes.ru](https://vcodes.ru).
+* 🏛️ **v3.0 — v5.1 ENTERPRISE (Industrial Protection Runtime & Dual Patent Shield):**
   * **Line Status:** Versions v3.0 through v5.1 are designated to the proprietary commercial Enterprise Runtime. Delivering hardware-level codebase integrity control, mission-critical kernel isolation, and architecture protection against destructive autonomous AI mutations.
-  * [ 🌐 Explore V-CODES AI-Metrika on GitHub ➔ ](https://github.com/vlad-utyansky/ai-metrika)
+  * **Battle Deployment & Dual Patent:** Engineered 100% on the Enterprise v5.1 standard in record time, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform has been formally registered in the State Register of Computer Software (**Rospatent Certificate № 2026696929, Nov 24, 2026**). Official portal: [vcodes.ru](https://vcodes.ru).
   * [ 🤝 Request Audit & Enterprise v5.1 Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
+
+* 🏛️ **v5.4 ENTERPRISE (November 27, 2026 / Industrial Protection Runtime & Dual Patent Shield):**
+  * **Official Release & Live Pilot Beta (Nov 27, 2026):** Engineered on the Enterprise standard in record time, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform has officially launched into public pilot beta testing (**Rospatent Certificate № 2026696929, Nov 24, 2026**). It delivers fine-grained telemetry of LLM bots (ChatGPT, Claude, Perplexity, Applebot, Yandex Neuro) and recording of neurorhythms with $O(1)$ efficiency. Live showcase portal: [vcodes.ru](https://vcodes.ru).
+  * **Line Status:** Versions v3.0 through v5.4 are designated to the proprietary commercial Enterprise Runtime. Delivering hardware-level codebase integrity control, mission-critical kernel isolation, and architecture protection against destructive autonomous AI mutations.
+  * [ 🌐 Explore V-CODES AI-Metrika on GitHub ➔ ](https://github.com/vlad-utyansky/ai-metrika)
+  * [ 🤝 Request Audit & Enterprise Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
