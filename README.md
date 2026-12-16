@@ -898,7 +898,7 @@ The **«Utyansky Index»** standard is distributed under a transparent hybrid **
   * [ 🤝 Request Audit & Enterprise Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
 * ⚡ **v6.3 ENTERPRISE (December 16, 2026 / Algorithm 2 "Rails", Zero-Regression Shield & V-CODES Ecosystem):**
   * **Industrial "Rails" Mode & Token Efficiency:** introduced micro-step task execution for lightweight AI models, strict protection of golden modules against accidental overwrites, and up to 80% token savings.
-  * **Infrastructure Shield & Preventive Handoffs:** added end-to-end server self-diagnostics, step-by-step recovery runbooks, and automated encrypted cloud backups.
+  * **Infrastructure Shield & Preventive Handoffs:** added end-to-end system self-diagnostics and step-by-step recovery runbooks.
   * **Live Ecosystem Launch:** powered by our Dual Patent Shield (№ 2026691737 & № 2026696929), launched the full-scale V-CODES AI-Metrika & Brand GEO Radar ([vcodes.ru](https://vcodes.ru) / [geo.vcodes.ru](https://geo.vcodes.ru)) alongside **V-Whisper** lead radar.
   * **Line Status:** Versions v3.0 through v6.3 belong to the proprietary commercial Enterprise Runtime.
   * [🌐 Open V-CODES Platform ➔](https://vcodes.ru) | [🤝 Request Audit & Enterprise Integration (info@vau.ru) ➔](https://index.utyanskiy.ru/#contacts)
