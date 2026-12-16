@@ -1,6 +1,6 @@
 > **Announcement (November 11, 2026):** The public evaluation pilot of the Utyansky Index has formally concluded. The final pilot reference release is **v2.6.8** (UtyanskyDevKit).
 >
-> Advanced production releases (**v3.0 – v5.x+**, "Enterprise Runtime") are supplied strictly on a commercial basis under contract. This repository remains the public home of the open architectural specification. Previously published evaluation materials are protected by intellectual property laws and Rospatent Certificate No. 2026691737; commercial exploitation, unauthorized modification, and redistribution are strictly prohibited.
+> Advanced production releases (**from v3.0+**, "Enterprise Runtime") are supplied strictly on a commercial basis under contract. This repository remains the public home of the open architectural specification. Previously published evaluation materials are protected by intellectual property laws and Rospatent Certificate No. 2026691737; commercial exploitation, unauthorized modification, and redistribution are strictly prohibited.
 >
 > [Full Announcement](docs/ANNOUNCEMENT.md) · Commercial Licensing & Audit: info@vau.ru · Production Showcase: [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika)
 
@@ -900,7 +900,7 @@ The **«Utyansky Index»** standard is distributed under a transparent hybrid **
   * **Industrial "Rails" Mode & Token Efficiency:** introduced micro-step task execution for lightweight AI models, strict protection of golden modules against accidental overwrites, and up to 80% token savings.
   * **Infrastructure Shield & Preventive Handoffs:** added end-to-end system self-diagnostics and step-by-step recovery runbooks.
   * **Live Ecosystem Launch:** powered by our Dual Patent Shield (№ 2026691737 & № 2026696929), launched the full-scale V-CODES AI-Metrika & Brand GEO Radar ([vcodes.ru](https://vcodes.ru) / [geo.vcodes.ru](https://geo.vcodes.ru)) alongside **V-Whisper** lead radar.
-  * **Line Status:** Versions v3.0 through v6.3 belong to the proprietary commercial Enterprise Runtime.
+  * **Line Status:** Versions from v3.0+ belong to the proprietary commercial Enterprise Runtime.
   * [🌐 Open V-CODES Platform ➔](https://vcodes.ru) | [🤝 Request Audit & Enterprise Integration (info@vau.ru) ➔](https://index.utyanskiy.ru/#contacts)
 * 🔮 **(Under Active R&D / Preview):**
   * **Autonomous Multi-Agent Swarms:** Zero-conflict concurrent code engineering for swarms of 10–20 autonomous AI agents in monorepos.
