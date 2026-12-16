@@ -896,6 +896,12 @@ The **«Utyansky Index»** standard is distributed under a transparent hybrid **
   * **Line Status:** Versions v3.0 through v5.4 are designated to the proprietary commercial Enterprise Runtime. Delivering hardware-level codebase integrity control, mission-critical kernel isolation, and architecture protection against destructive autonomous AI mutations.
   * [ 🌐 Explore V-CODES AI-Metrika on GitHub ➔ ](https://github.com/vlad-utyansky/ai-metrika)
   * [ 🤝 Request Audit & Enterprise Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
+* ⚡ **v6.3 ENTERPRISE (December 16, 2026 / Algorithm 2 "Rails", Zero-Regression Shield & V-CODES Ecosystem):**
+  * **Industrial "Rails" Mode & Token Efficiency:** introduced micro-step task execution for lightweight AI models, strict protection of golden modules against accidental overwrites, and up to 80% token savings.
+  * **Infrastructure Shield & Preventive Handoffs:** added end-to-end server self-diagnostics, step-by-step recovery runbooks, and automated encrypted cloud backups.
+  * **Live Ecosystem Launch:** powered by our Dual Patent Shield (№ 2026691737 & № 2026696929), launched the full-scale V-CODES AI-Metrika & Brand GEO Radar ([vcodes.ru](https://vcodes.ru) / [geo.vcodes.ru](https://geo.vcodes.ru)) alongside **V-Whisper** lead radar.
+  * **Line Status:** Versions v3.0 through v6.3 belong to the proprietary commercial Enterprise Runtime.
+  * [🌐 Open V-CODES Platform ➔](https://vcodes.ru) | [🤝 Request Audit & Enterprise Integration (info@vau.ru) ➔](https://index.utyanskiy.ru/#contacts)
 * 🔮 **(Under Active R&D / Preview):**
   * **Autonomous Multi-Agent Swarms:** Zero-conflict concurrent code engineering for swarms of 10–20 autonomous AI agents in monorepos.
   * **DSL (Distributed Slot Locking):** Write-intent coordination via lease-based domain coordinate reservations.
