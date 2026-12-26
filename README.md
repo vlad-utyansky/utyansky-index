@@ -9,7 +9,7 @@
 <!-- [IDX: 00100] Header, Regalia & State Priority Accreditation -->
 <div align="center">
 
-### [ 🤝 Discuss Integration & Enterprise v5.1 Audit ➔ ](https://index.utyanskiy.ru/#contacts)
+### [ 🤝 Discuss Integration & Enterprise Audit ➔ ](https://index.utyanskiy.ru/#contacts)
 
 <br/>
 
@@ -887,7 +887,7 @@ The **«Utyansky Index»** standard is distributed under a transparent hybrid **
 * 🏛️ **v3.0 — v5.1 ENTERPRISE (Industrial Protection Runtime & Dual Patent Shield):**
   * **Line Status:** Versions v3.0 through v5.1 are designated to the proprietary commercial Enterprise Runtime. Delivering hardware-level codebase integrity control, mission-critical kernel isolation, and architecture protection against destructive autonomous AI mutations.
   * **Battle Deployment & Dual Patent:** Engineered 100% on the Enterprise v5.1 standard in record time, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform has been formally registered in the State Register of Computer Software (**Rospatent Certificate № 2026696929, Nov 24, 2026**). Official portal: [vcodes.ru](https://vcodes.ru).
-  * [ 🤝 Request Audit & Enterprise v5.1 Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
+  * [ 🤝 Request Audit & Enterprise Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
 
 * 🏛️ **v5.4 ENTERPRISE (November 27, 2026 / Industrial Protection Runtime & Dual Patent Shield):**
   * **Official Release & Live Pilot Beta (Nov 27, 2026):** Engineered on the Enterprise standard in record time, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform has officially launched into public pilot beta testing (**Rospatent Certificate № 2026696929, Nov 24, 2026**).
@@ -896,6 +896,13 @@ The **«Utyansky Index»** standard is distributed under a transparent hybrid **
   * **Line Status:** Versions v3.0 through v5.4 are designated to the proprietary commercial Enterprise Runtime. Delivering hardware-level codebase integrity control, mission-critical kernel isolation, and architecture protection against destructive autonomous AI mutations.
   * [ 🌐 Explore V-CODES AI-Metrika on GitHub ➔ ](https://github.com/vlad-utyansky/ai-metrika)
   * [ 🤝 Request Audit & Enterprise Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
+
+* 🛡️ **v7.0 ENTERPRISE (December 27, 2026 / Utyansky Index):**
+  * **Acceptance Control:** introduced an independent verification layer with automatic blocking of incomplete stages.
+  * **Unified Control Matrix:** three operational circuits unified into a single industrial standard.
+  * **Production Stabilization:** following three weeks of calibration, the system has confirmed stable operation in standard production mode.
+  * **Lineage Status:** Versions v3.0+ are classified under the closed commercial industrial-protection perimeter (Enterprise Runtime).
+  * [ 🌐 Open Utyansky Index ➔ ](https://index.utyanskiy.ru/) | [ 🤝 Discuss Enterprise Deployment & Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
 * ⚡ **v6.3 ENTERPRISE (December 16, 2026 / Algorithm 2 "Rails", Zero-Regression Shield & V-CODES Ecosystem):**
   * **Industrial "Rails" Mode & Token Efficiency:** introduced micro-step task execution for lightweight AI models, strict protection of golden modules against accidental overwrites, and up to 80% token savings.
   * **Infrastructure Shield & Preventive Handoffs:** added end-to-end system self-diagnostics and step-by-step recovery runbooks.
@@ -1068,7 +1075,7 @@ The **«Utyansky Index»** standard is distributed under a transparent hybrid **
 * 🏛️ **v3.0 — v5.1 ENTERPRISE (Industrial Protection Runtime & Dual Patent Shield):**
   * **Line Status:** Versions v3.0 through v5.1 are designated to the proprietary commercial Enterprise Runtime. Delivering hardware-level codebase integrity control, mission-critical kernel isolation, and architecture protection against destructive autonomous AI mutations.
   * **Battle Deployment & Dual Patent:** Engineered 100% on the Enterprise v5.1 standard in record time, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform has been formally registered in the State Register of Computer Software (**Rospatent Certificate № 2026696929, Nov 24, 2026**). Official portal: [vcodes.ru](https://vcodes.ru).
-  * [ 🤝 Request Audit & Enterprise v5.1 Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
+  * [ 🤝 Request Audit & Enterprise Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
 
 * 🏛️ **v5.4 ENTERPRISE (November 27, 2026 / Industrial Protection Runtime & Dual Patent Shield):**
   * **Official Release & Live Pilot Beta (Nov 27, 2026):** Engineered on the Enterprise standard in record time, the [V-CODES AI-Metrika](https://github.com/vlad-utyansky/ai-metrika) platform has officially launched into public pilot beta testing (**Rospatent Certificate № 2026696929, Nov 24, 2026**).
@@ -1077,3 +1084,10 @@ The **«Utyansky Index»** standard is distributed under a transparent hybrid **
   * **Line Status:** Versions v3.0 through v5.4 are designated to the proprietary commercial Enterprise Runtime. Delivering hardware-level codebase integrity control, mission-critical kernel isolation, and architecture protection against destructive autonomous AI mutations.
   * [ 🌐 Explore V-CODES AI-Metrika on GitHub ➔ ](https://github.com/vlad-utyansky/ai-metrika)
   * [ 🤝 Request Audit & Enterprise Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
+
+* 🛡️ **v7.0 ENTERPRISE (December 27, 2026 / Utyansky Index):**
+  * **Acceptance Control:** introduced an independent verification layer with automatic blocking of incomplete stages.
+  * **Unified Control Matrix:** three operational circuits unified into a single industrial standard.
+  * **Production Stabilization:** following three weeks of calibration, the system has confirmed stable operation in standard production mode.
+  * **Lineage Status:** Versions v3.0+ are classified under the closed commercial industrial-protection perimeter (Enterprise Runtime).
+  * [ 🌐 Open Utyansky Index ➔ ](https://index.utyanskiy.ru/) | [ 🤝 Discuss Enterprise Deployment & Integration (info@vau.ru) ➔ ](https://index.utyanskiy.ru/#contacts)
